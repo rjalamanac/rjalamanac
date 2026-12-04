@@ -12,20 +12,60 @@ I have more than ten years of experience developing software across web technolo
 - Always learning, always refining
 
 ## GitHub Activity
-
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats-smoky-five-60.vercel.app/api?username=rjalamanac&show_icons=true&theme=transparent&hide_border=true" />
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-stats-extended-v3pj.vercel.app/api?username=rjalamanac&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&locale=es"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-stats-extended-v3pj.vercel.app/api?username=rjalamanac&show_icons=true&include_all_commits=true&theme=default&hide_border=true&locale=es"
+  />
+  <img
+    width="49%"
+    alt="Estadísticas de GitHub de rjalamanac"
+    src="https://github-stats-extended-v3pj.vercel.app/api?username=rjalamanac&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&locale=es"
+  />
+</picture>
 
-<img width="48%" src="https://streak-stats.demolab.com?user=rjalamanac&theme=transparent&hide_border=true" />
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-stats-extended-v3pj.vercel.app/api/top-langs?username=rjalamanac&layout=compact&langs_count=8&theme=github_dark&hide_border=true"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-stats-extended-v3pj.vercel.app/api/top-langs?username=rjalamanac&layout=compact&langs_count=8&theme=default&hide_border=true"
+  />
+  <img
+    width="49%"
+    alt="Lenguajes más utilizados por rjalamanac"
+    src="https://github-stats-extended-v3pj.vercel.app/api/top-langs?username=rjalamanac&layout=compact&langs_count=8&theme=transparent&hide_border=true"
+  />
+</picture>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rjalamanac&theme=transparent" />
+<br />
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rjalamanac&theme=transparent" />
-
-<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rjalamanac&theme=transparent" />
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com?user=rjalamanac&theme=github-dark-blue&hide_border=true&locale=es"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://streak-stats.demolab.com?user=rjalamanac&theme=default&hide_border=true&locale=es"
+  />
+  <img
+    width="98%"
+    alt="Racha de contribuciones de rjalamanac"
+    src="https://streak-stats.demolab.com?user=rjalamanac&theme=transparent&hide_border=true&locale=es"
+  />
+</picture>
 
 </div>
+
 
 ## Selected Projects
 
